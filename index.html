@@ -1,61 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Tuition & Mentorship Requests</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <title>Tuition & Mentorship Requests</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>📘 Tuition & Mentorship Portal</h1>
-  </header>
+    <header>
+        <h1>📘 Tuition & Mentorship Portal</h1>
+    </header>
+    <!-- Request Form -->
+    <section class="form-section">
+        <h2>Submit a Request</h2>
+        <form id="requestForm">
+        <div class="form-group">
+            <label>Request Type:</label>
+            <select id="type" required>
+            <option value="tuition">Tuition</option>
+            <option value="mentorship">Mentorship</option>
+            </select>
+        </div>
 
-  <!-- Request Form -->
-  <section class="form-section">
-    <h2>Submit a Request</h2>
-    <form id="requestForm">
-      <div class="form-group">
-        <label>Request Type:</label>
-        <select id="type" required>
-          <option value="tuition">Tuition</option>
-          <option value="mentorship">Mentorship</option>
-        </select>
-      </div>
+        <div class="form-group">
+            <label>Subject / Area:</label>
+            <input type="text" id="subject" placeholder="e.g. Mathematics / Career Guidance" required />
+        </div>
 
-      <div class="form-group">
-        <label>Subject / Area:</label>
-        <input type="text" id="subject" placeholder="e.g. Mathematics / Career Guidance" required />
-      </div>
+        <div class="form-group">
+            <label>Description:</label>
+            <textarea id="description" placeholder="Describe your request..." required></textarea>
+        </div>
 
-      <div class="form-group">
-        <label>Description:</label>
-        <textarea id="description" placeholder="Describe your request..." required></textarea>
-      </div>
+        <div class="form-group">
+            <label>Preferred Time:</label>
+            <input type="datetime-local" id="time" />
+        </div>
 
-      <div class="form-group">
-        <label>Preferred Time:</label>
-        <input type="datetime-local" id="time" />
-      </div>
+        <div class="form-group">
+            <label>Attach File (optional):</label>
+            <input type="file" id="file" />
+        </div>
 
-      <div class="form-group">
-        <label>Attach File (optional):</label>
-        <input type="file" id="file" />
-      </div>
+        <button type="submit" class="btn-primary">Submit Request</button>
+        </form>
+    </section>
 
-      <button type="submit" class="btn-primary">Submit Request</button>
-    </form>
-  </section>
+    <!-- Dashboard -->
+    <section class="dashboard">
+        <h2>📋 Requests Dashboard</h2>
+        <div id="requestList"></div>
+    </section>
 
-  <!-- Dashboard -->
-  <section class="dashboard">
-    <h2>📋 Requests Dashboard</h2>
-    <div id="requestList"></div>
-  </section>
+    <footer>
+        <p>© 2025 Tuition & Mentorship System</p>
+    </footer>
 
-  <footer>
-    <p>© 2025 Tuition & Mentorship System</p>
-  </footer>
-
-  <script src="scripts.js"></script>
+    <script src="scripts.js"></script>
 </body>
 </html>
